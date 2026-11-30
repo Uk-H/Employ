@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-29 14:50",
+  "updated": "2026-11-30 15:28",
   "news": {
     "삼성전자": [
+      {
+        "title": "삼성전자서비스, ‘현금 없는 매장’ 확대 - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBod2tSZ3lueGx1c3p1RGdMWnZPXy1DZ0haMXozN1JCeXNib05ZenM3ak82WUh2SFFDOEFlZXFDdmh0R3k2ZWg3NGtaZEN2OHlrWFJWU0FyNjVWSTFiVVNsd0lnQ0xRR3hPQzhTOHFZeWLSAXRBVV95cUxPR3RqVEhzdFE5VFNpRWY3QnhMaFZCMXNHMHhDUkM5bFJPU0c1ZFhLZm9iTjJoV2E5Zm5oajZqbUNpM2JYblpzb2l4dGFLQ2tvajUwQzFicjhCU2k2OEtjVDR5N1U2U3E1QjJleFMyWVBpdUI4ZQ?oc=5",
+        "source": "IT조선",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "삼성전자서비스, '현금 없는 서비스센터' 전국 확대 - 포인트데일리",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9id0kwbmdQOWZMWW9EOE5DX2Q4S0l4NVZZUE41NkFzTHBjU0I4emhEVUQxYmd4dlJ6RXFpeUJZRXM5bkw1dG5vTWllWkh4czgwU3NuZmdpcGVOSko2TFZnUXpZRTVqY21OSWZnZmZYMzjSAXRBVV95cUxNSWpadHVsMkt0MWZaUTlmZUFaeUhyTWVaVmQzNXA1aE1nV2stRjNlZXZTOVFvb0I5ZW84V1kzMzBEU21JbEtCczBJTWs2ZGFoUVZTWHl0ZFhrdV92YlozSDJFY08wZ0NzNzdaVVZBYzJhU190YQ?oc=5",
+        "source": "포인트데일리",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "삼성전자서비스, ‘현금 없는 서비스센터’ 확대 – 삼성전자 뉴스룸 - samsung.com",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYkJOYm5UUUxkdWFnaHYtR1AzQl9EUXlYNl9DQWFaMlo5ZFBEUE5fUHB1MnhWeXprSFNmeE9VNmVHMGZONnZPU1JVQlBtM2hVYnJjUXVodzRwdzVhY3RIZ092ZVdHRHRGWWJYOWdnNkdDZnFUSUs2U3BXd3p0WWFrYkNVZjQzMGs0R2VyZnFxY01xdkd6V3JSOHdhMFlvei02ZXhGbFdqM1A3VVZyQTl2SVoycXByaVFOUWJsVE1ZemZsc2J4MUpGMG1FNXRBODRrY0QwNWtjYVlueElGSVZfemRsdVhydDhhZzZWbGN0eGJDa2RYemh2V0tWT0RPSFZkVUxmMGJDQm5oQ3hLS3A3cFhCSElKdHMyV2VlUnFmWQ?oc=5",
+        "source": "samsung.com",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "마이크론, '서울 근무' 내걸고 HBM 인재 채용…삼성·SK 정조준 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSUxUUFg5aGdvbFpqa2dWTzRuLTBPNFpYUV9fOGlNc2tLSHVRc1FpX0JRaGVhaGJRREpJNEZUR1JocUZ3TlJrdHhSX3R5UQ?oc=5",
+        "source": "전자신문",
+        "date": "2026-11-30"
+      },
       {
         "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라” - 경향신문",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ODNLeXRkSkUzeDZaMWN3R1YwajVVbXdmVXRKeVhGY1c1UzktV0FLaUEzR2FjVDRRVXFPSFZlMXRmNWc1cjI5cnVpSzRURVg3UUQ5ZEdXRU0xZ9IBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
@@ -12,30 +36,6 @@
         "title": "韓총리, 삼성전자·SK하이닉스에 “내년 채용 많이 해달라” - 동아일보",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HUGZhNzZKeXYyUEF0RjhvdzZjYmRDWUFHTzBsYXFuUDFFcXJFd2hZUGpmcnN4R3dJUzNLNS1NYl90NzlDbEdsamQydmRWSXdBOXh0X2IxWWtiSC1ydzhObzNwUDliWHlrT1Fmc2hLTHZ1eTg0SVpn0gFmQVVfeXFMUGRBS0NwVzF5dEUwU3p2Z1MwU09kdHF2UkFPcF9MbDljZmdZaTRENjFRcHVMdEVXV3lWa2luNjZkNmZUcEwtYUItYW9aSkRFUTZ3ZGFVbm16VmxmN2dKaTUtQnluRWJB?oc=5",
         "source": "동아일보",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "한성숙 총리, 삼성전자·SK하이닉스에 “청년 채용 늘려달라” - 에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5cTVBdnhJOGdDcUlnWXc0b1pVY3MtblBGbXVIQVE2WjhjanNuaWxRelEwZkxMVE04dkZvNmtIWTRjbnpCdlRzWFJpRll0a2FNQTRTbmoyWGdFWTA?oc=5",
-        "source": "에너지경제신문",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "한성숙 총리, 삼성전자·SK하이닉스에 청년 채용 확대 당부 - M이코노미뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13YW1pUmZUaVJlWnJyLWFSVzZLQWI2Q3oyakhJOGw0YjR5aGFQSXFTT0VSMy1tRnZjWFBuWkkySEVITW5MSDA3RExadklpNDBpVl9BNGQ2cHVnbWxDNS05ZnlGekJUTWM?oc=5",
-        "source": "M이코노미뉴스",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "한 총리, 삼성·SK에 \"청년 채용 많이 해달라\" - 연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ib0R2QTdnS1VpSGVZcXB0QXdtMUhIZTJGVEJfUVZBMG41RTB6TVkza2tncHBFYU4tRTBRVV9MRWdwdmZfZ1BpU3VyTnJsN1RnVXdhNGdCRGdUeHp6ZGhnQUdzOW1hNFU?oc=5",
-        "source": "연합뉴스TV",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "\"삼성은 다들 가고 싶어 하니까\"…韓총리, 채용 부스서 꺼낸 말 - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQzJCMmpwVjNkZmhKd3BsUDdEVzJxdWM3MC1xNUhNY092U0RRTXFhOEs3clBGbHRybmM1eVlFZmFtNk5fVXZ5SEx2RVI5UWhPNFNGMkRQRDRHQQ?oc=5",
-        "source": "한국경제",
         "date": "2026-11-28"
       }
     ],
@@ -47,37 +47,43 @@
         "date": "2026-11-27"
       },
       {
-        "title": "현대차그룹, 완속충전기 통합...2027년 국내 출시 - 에너지플랫폼뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZTNUcExTeGF3U1JLNUMtaENIc21jT3dob1ZSeVh4V3FtNktON1E2bFRtcmQ2akRLeU0yMl90MTU4dmhEQkZuU21uYVdLMS1DekthQVZSMjFna2VOTW9faVlwWGNVWHF4RU1CTdIBcEFVX3lxTFAxQnZ5TFAtcnQ5cTM1VlhYcEFFLVRCbDhRTnpNSG13eHo2bktUZTZKNGh3UnpwbC1ESUZvVzdBRlhUOS1KSE5GQWluUTdwdG5tVV9lUWxqT3g1ZWdhQ1ZSTGVWUXFhd2lqNHU0MTM5R2Q?oc=5",
-        "source": "에너지플랫폼뉴스",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "현대차그룹, ‘HMG 글로벌 완속충전기’ 공개 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTVHZjI1Z0FrelFrQ04wOFBzbmxINXdTMTVmMGFjUnM5a040ZXRqb3dmX2pJdVMxcFdsSy00QU9iS0drc1ZRTy1UV3hTX3U1aHV5UHVPTDZhRVVfX2R6RXRUbzFHVFctR0xsd25ZdTF5SW5RMEFJZHpIVjdxMmVXLVFtWHYyZTUxUXloZVhscGRqclFwcUh0aExoNXJVQQ?oc=5",
-        "source": "Hyundai Motor Group",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "현대차그룹, 英 탑기어 어워즈 6년 연속 수상 - 인사이트코리아",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTWFM3N2hJT21mbDhKdHZwalhYbkt1eGdaYlpZOUZPOUE4c0EzYWkwMFJxVnIwMTNpR2VrQVpsQWVjOTdXWUwzUElPWmlodzFEUE9rMGlQZnhyVVF0ZTY3OURXT0N3Y2JVbWp2Nlg3RnJyYTDSAXdBVV95cUxOOFE0aEV4MklRaEFYWHhUWEVRRG5mY3lIRDl1T2ZuOFppc09qcHFMc1ZjYlF6OS1fMzBJZ29uLU44eUNaX1dudXJ4MEVjMm1SYVRiTlY1TXdDZEFmempwOXBuSGRyaFZ1bGtXMHQyMk5kbjVvQ3pnVQ?oc=5",
-        "source": "인사이트코리아",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "현대차그룹, 탑기어 6년 연속 수상... 한국타이어, 국가품질경영대회서 8개 상 외[시경Today-자동차] - 시장경제신문",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02Z0prVmFIRWRUcE81SkM4aURTaFJxc3FoRVo4cF80cWtncXdzU2xLWWpCdk1TNEtiQWdCT0lHLVdnaXpQaWthUFY3S2N6aVdIbTdXZzY1VmNCZ2ZCNkptNzFyQ1luZ2ZzWUxGS2lIZ0o?oc=5",
+        "title": "현대차그룹, 미국 시험장서 3540만km 검증... 한국토요타 후원 꿈나무오케스트라 외[시경Today-자동차] - 시장경제신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZkhfTXRPYmlXbllNeE1fXzJrN2ZZVndHYS1nTFBlaERxTmpsY2ZMTmRNWnBBa0RGWHI1MWFzX1dPQ1Vmbi1fT1VmS0FjMXlvdEhMdzgwOU43NFdrZUQ1ODNsbmJuZFZLak81bDhibk8?oc=5",
         "source": "시장경제신문",
-        "date": "2026-11-26"
+        "date": "2026-11-30"
+      },
+      {
+        "title": "현대차, 채용전환형 인턴 '하이테크 탤런트 트랙' 모집…내년 2분기 정규직 입사 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4R2F5YTZ3cXg2SWJRNjhBSFFVcjZBSFJxR09uOUpVaXd4R3RnVEJzaElaZUw1TEdObTVsd0FPUzhqUE1SNU5WS25GTDZDZw?oc=5",
+        "source": "전자신문",
+        "date": "2026-11-11"
       },
       {
         "title": "현대차, 최고 정비 전문가 ‘그랜드마스터’ 13명 선발 - IT조선",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmYW4tTlotTDYzdWFOYUg1SkdMNnRHYlBpbU1DWk1SeGNYQVllZ1FOSEtqNkJvQmozenFVbkNPT1pnOUFmdjRhXzR6dW84MmszbE9BQUhDU09nTkYwSDFwWWQ3RERYZkk4bEM0c1NvWkHSAXRBVV95cUxOQkVVTF9kUHo1NzRTNGJfYm15Ujl6YjUzYWs4OGxvUEdCd3BLSV83enRuUXFEaW9DX0ZMYzZFeERyQ2FhNVg3R3hHaW4wOE94RkJrY0V5UGhKbXVQZ3BPLXZreHhaTUl3MWxzS2hxMWdNRVNpYQ?oc=5",
         "source": "IT조선",
         "date": "2026-11-26"
+      },
+      {
+        "title": "현대자동차, ‘하이테크 탤런트 트랙’ 지원자 모집 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSk55TDNueWFub2MyVTFrcm5UUjdlWmx1TzRzYVcydGJNMDVReU8wd2xhSm12LV9jWHFCRlI3M0o0S2k2a0JmUTVDTkQxaXVJN1dob0VwRHp1dDdqNGs3ckEtdGNzTHZkVERlLVc3czFiaGFHX214RXZCb0tWaDhDQUgxd0EwZkp6aG1HcFlMdVdUOEFpTTNkRXNiN3J0M1k?oc=5",
+        "source": "Hyundai Motor Group",
+        "date": "2026-11-11"
+      },
+      {
+        "title": "\"정년 연장·채용 확대\" 폭주하는 현대차노조 - 머니투데이 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNnk1Wi1EX3J5a0lNdmt5V200dnJKaWd1WkkySzRrN3huVDRDb21xVkRSMUtDZDNZN29rcDRhTHd6b2hhWXlsTmppTm0zZEIzaGtDbE5xWW41bTVCeW1qZ0EzeEtCbkdncVdXb9IBckFVX3lxTE5rcTlPenN5NUx2SjAzVjhCaFBBZGV2emZWOWpLR092a1FTUG85M1ZJNEJNUFBsUjJyalp5c0s1NkIyZUk2bjR3aFRJaWc1YVpyM3ZOeFV0b3FIYUZKS3dNWldVTHUtVWZRY3ZmcFc4Y3hXdw?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-18"
       }
     ],
     "SK하이닉스": [
+      {
+        "title": "마이크론, '서울 근무' 내걸고 HBM 인재 채용…삼성·SK 정조준 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSUxUUFg5aGdvbFpqa2dWTzRuLTBPNFpYUV9fOGlNc2tLSHVRc1FpX0JRaGVhaGJRREpJNEZUR1JocUZ3TlJrdHhSX3R5UQ?oc=5",
+        "source": "전자신문",
+        "date": "2026-11-30"
+      },
       {
         "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라” - 경향신문",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ODNLeXRkSkUzeDZaMWN3R1YwajVVbXdmVXRKeVhGY1c1UzktV0FLaUEzR2FjVDRRVXFPSFZlMXRmNWc1cjI5cnVpSzRURVg3UUQ5ZEdXRU0xZ9IBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
@@ -91,14 +97,14 @@
         "date": "2026-11-28"
       },
       {
-        "title": "한성숙 총리, 삼성전자·SK하이닉스에 \"신입 많이 뽑아달라\"…AI 시대 청년 취업난 해법은? 💼 - 뉴닉",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPYzY0ZExSd3hQUWY5a0Foa1NjbFFmd3N0b0xhMEZERHh1NTRMNmw1Zm1JSmtwcGt5QkJtMEJyU0Z0S0ZxTm5YRDMxVFBkWFA4N1Rj?oc=5",
-        "source": "뉴닉",
-        "date": "2026-11-29"
+        "title": "한성숙 총리, 삼성·SK하이닉스에 청년 채용 확대 요청 - KBC광주방송",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yaXlPLTE3c3Y4c29CdVhfNnAzRnJqZERrSVdzVm1VTF9jVHg0a0o5d3hFaGNfNDB1cXVoM0xQWUt6R1pvZUZTZ1ZnV3RPT2V6UXdwUW1UbHpPS2lUMC1DMw?oc=5",
+        "source": "KBC광주방송",
+        "date": "2026-11-28"
       },
       {
-        "title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\" | - 연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52MUlxQWxGRElXV1l6NlBDWnNGRjBlM1p4SjlGcDM2LUhScTl0NXJFTXZuNEhZb0RNenZnZzZxRVA5cTRZUVg4alRyU2YwVmdSVU4yN21nMkNWX2VaREJudjRPQnBfN0pINGxBTVdPNThqcThN?oc=5",
+        "title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\" - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94YWZSVG0zaEpEczAwcDNERlNNdzJ5SnNYM0dVVEJYX3VEN2N6MFVISjlKUjFmTkdaRi1IX3pLZDhwQm12LUhLQVlTUGU1MTdPLXNfcHhlS0hCNnpOUjlHU0JLR3Z6RFZlYlNxT2hjUVE?oc=5",
         "source": "연합인포맥스",
         "date": "2026-11-28"
       },
@@ -107,15 +113,21 @@
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5cTVBdnhJOGdDcUlnWXc0b1pVY3MtblBGbXVIQVE2WjhjanNuaWxRelEwZkxMVE04dkZvNmtIWTRjbnpCdlRzWFJpRll0a2FNQTRTbmoyWGdFWTA?oc=5",
         "source": "에너지경제신문",
         "date": "2026-11-28"
-      },
-      {
-        "title": "한성숙 총리, 삼전·하이닉스에 \"신입 많이 채용해 달라\" - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxtNDU1T3owalJPRUdpLXN2QWpaWHg3dWR3cDJIQ1JWbk9MU0Q4UVd6UTZ6dzNHQVAtMFZNcmJCOEVHOU5kT0RyNXNCSFZ4NlhocXJ4UWJiSlRaM2toeHNqM3BXQnlISDAyMkZ1a3RzYW5LRU11SHRYSXNqOFNaaFcwVkROLTQ?oc=5",
-        "source": "조선일보",
-        "date": "2026-11-28"
       }
     ],
     "LG전자": [
+      {
+        "title": "LG전자, 설치 공간 줄인 냉장·냉동 설비 출시 - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIRzF5OGxveFhKaDJldU85NGtHU3Q2NlhTSEdjN2UyTXh1NmdBTFNscE5tNnIxNnlGeU9PZzEzYWk0Wksza3pWclk4bDl0YWQxRURLNDJ0ZVVHXzJKOUh5cTNtNkE4Nk56S19DRF9aalTSAXRBVV95cUxPUUZoLWVzc013aTBUZ2cxWVU2Y1N1eGJlczJSSS1NV3J6YnU5VFJoOW9iUzlwNnlMS0RVZVpuVXZCWWRCY0lVSUJ5bmhFZ0hwTk5sX3Btdk1hQm9nYmNvWXpxVlpDcG1teEcwNndWVTh0M25hYQ?oc=5",
+        "source": "IT조선",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "LG전자, 김장 김치 나누며 지역사회 이웃에 온정 전한다 - KIPOST",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmxaVUlUNFZ6QTY0UTNTdGNIZ0RJcExjYXVRRTlrM1NpZ3h4czJ3YzNhWTNtS0FXMUs1NjAwbThZRXZ0OTZFeTlJbHJNa1BEWk1SOTFrUEFQYWVLN3gxYXhNWkwtNWox0gFsQVVfeXFMTkdCMkJnVmI5YXkzeTJsRkxRakV3SnRJZVVjNVZZMlVXbVhMa2MxeDFFVndfUnRyZ0RETDlpUFd2Q3VxMmdWa0tQWHg2T1RIMlBqQVZPYTBDUGRaVmlILXdLdjFDMmFCbFE0Sk9x?oc=5",
+        "source": "KIPOST",
+        "date": "2026-11-26"
+      },
       {
         "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대와 접점 확대 - 파이낸셜투데이",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ2l1ZmJXbjFkTVBVUXhpeDNoNjI3WTlSR1p0M3g5Ykhra3Z2eTl4djd5d2tfLVF0NFBodHpTRWk4RHlLOTlXRU1mWFR5SGdtXzVoZmV5WnZzREJ3UkxHN3dLaGFVNVB4VGfSAW5BVV95cUxPWU5kcGg3bnR1M0xGejd1Ul9UeVMxa3lLblRUMm5rdmJCZ3QwM2hpR0NTVEdrZzZnamhxN1V2T1ZncHo0SklRd0FFNjNfTzVIdWIwOHhDWWtZeFlVNklTVmY2OFA1eVhVUFlOZjRsdw?oc=5",
@@ -129,66 +141,54 @@
         "date": "2026-11-29"
       },
       {
-        "title": "LG전자, 김장 김치 나누며 지역사회 이웃에 온정 전한다 - KIPOST",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmxaVUlUNFZ6QTY0UTNTdGNIZ0RJcExjYXVRRTlrM1NpZ3h4czJ3YzNhWTNtS0FXMUs1NjAwbThZRXZ0OTZFeTlJbHJNa1BEWk1SOTFrUEFQYWVLN3gxYXhNWkwtNWox0gFsQVVfeXFMTkdCMkJnVmI5YXkzeTJsRkxRakV3SnRJZVVjNVZZMlVXbVhMa2MxeDFFVndfUnRyZ0RETDlpUFd2Q3VxMmdWa0tQWHg2T1RIMlBqQVZPYTBDUGRaVmlILXdLdjFDMmFCbFE0Sk9x?oc=5",
-        "source": "KIPOST",
-        "date": "2026-11-26"
+        "title": "LG전자 채용 자소서 AI·Way Fit Test 전략 - 잡플래닛",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMHVOUnBIQzJVQ25obFZfSHBIUUpuM2sxVVJBaXNsTHJMbkhSVTVHNDFCckVYOHh5WWRlcDhLYzMxY0Z1bWtaMFBYdFNCMXNZQkxkYVQ3OVhnVjlvVTJwT0p1WUxlQ1J5dXRZR0E4cUFub2oxV3M1UTY3anFELWVZT1N6YVVIVjd4WlhvbTNKWDBrUGhwM00yU0pLMXlTOTYyeXlSSVItREdKZnBPWnFzYUJ4Q1hXZ2NoNWhfTF9xYUxMcE1XNUZVQW5uZXVFM3JsVlV3YU9ldEF2eDRQTlk0UHdpcw?oc=5",
+        "source": "잡플래닛",
+        "date": "2026-08-26"
       },
       {
         "title": "LG전자, 멕시코 명문대에 ‘어나더 캠퍼스’ 첫 해외 개관…글로벌 미래 세대 공략 - 나눔경제뉴스",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wVHpmdGtaa0pONi1lX3JUSXAwTi1vS190YjUybHlXM2JIMll4c3V1WER2UnNEMFRyTXJwRjFSRlBKYUpMZlJlajJkM1c0RF9BY0JWd3FRYjd6SXl0SDJ2Z3poT1BVZVNkMURDWA?oc=5",
         "source": "나눔경제뉴스",
         "date": "2026-11-29"
-      },
-      {
-        "title": "LG전자, 9개 제품 우수디자인 선정 - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIaUdFSW9ZX2c0WVpMeEMtTFA2bUhQNS1uSWJONXlQeHRDNjB5U0c4MTQ0Z1g2Rjc4ZHctSk9ibG8wUENhUURTeGlTT3pfYlptZzVLZE1YWkV1blZST3dzRkhZT3pyMmxrOF91UXQ0NjbSAXRBVV95cUxQdWxvX2JOLU9ZTEFBRVhOTFpmcnVwT0hkdVhnNFRwZWpaZjc3WDhTeGNKdlA2ZXVOMlJEUjVSQm9BaGdldm5JT29QcTRrRkVtc0F1ZE9udl95T2xHZkFRc29IZzdoQ1pOb01kM3ZJWnZ2b3ZILQ?oc=5",
-        "source": "IT조선",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "LG전자, 싱가포르 복합쇼핑몰에 AI홈 체험공간 - 중소기업신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xbTlRaE13eS1zWWthZkRJajN1cDNfU3BCTVgzdThRQURQSkFrTVFGT29YU0dNNVJ2c1d4SklMUHJuQTdhUzFiMmJoZVR1aWpPU0MxejVpLW1HSHhqMFl5dW9vWUZVcWNBRGVNTw?oc=5",
-        "source": "중소기업신문",
-        "date": "2026-11-23"
       }
     ],
     "네이버": [
       {
-        "title": "“이번 주말 라운드 어디서?”…네이버, ‘골프장 실시간 예약’ 기능 도입 - NAVERCorp.",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aOXJuR1hqWENXVVR3aUx4VDlQODd0UFZGeWlqaTkyaDdVdjVldTk0SmtZWnRKV3RpRkxiT01xT0xHNkRYUUhqUnVubVhzOTJZRGtQOFFrbXM5dHFUNFBhY0V6bzFiMVkxSHIteG02WFFqUQ?oc=5",
-        "source": "NAVERCorp.",
-        "date": "2026-11-27"
-      },
-      {
-        "title": "韓총리, 삼성·SK·네이버에 “채용 늘려달라” 요청 - www.dt.co.kr",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qTHhuUHNWemN5Z25USFVTQ3BObnN6bk5QWTVaUThkVDBvckNfV1NFZEY5MTFPM1o4U09KNTFZNHE1SUNlQWxJeEE5MHlNUQ?oc=5",
-        "source": "www.dt.co.kr",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "케이뱅크 '네이버페이 사장님 신용대출' 출시 - 중소기업신문",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IbXYxSkxndks2Q0Yxb1phYkQ0ZmRwUUtfMGlXV2l1UUQ0REhURzFSSHh5aHhrZXNVUk9OTHV6MzJBLXhzcms0SW9IV3ZuZnRmQm03SWpLTzdiTHAyRmJOQ3BqbTFMS1JGcU9LWjNR?oc=5",
-        "source": "중소기업신문",
-        "date": "2026-11-27"
-      },
-      {
-        "title": "네이버 N배송, 물류 거점 구축 이끌 리더급 경력직 영입 - 잡포스트",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkSFNmNXFMSFZNV1g0WVlQUUxVOHZNc3BJRDY0d2ZzNWNRQzBRNFg5VGNfTVB0VjB4OFJNS1ZBbTFqbXFqNElkREItZVgyTWwyRVZjNDhfRUphUFNTd2czT0c4VzZUOHVwLVFrZ1RB0gFyQVVfeXFMT0l3eF9EQ0hlR0tHU0VtZ2d1ai1VVUxUd1NNV3VaQ2IxRE9oa2pMOTdvNFZaWktmUndYa1VSTGtlcWF6QnpWeC14ZmlGMzBhU3RUTlNHc2lNWTBSS29DX0M3VGVNSkJNMTNQN2ZUY09OMVF3?oc=5",
+        "title": "네이버웹툰, 검색 엔지니어 채용연계형 인턴 선발 - 잡포스트",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pdjRnRWFYSTlWWVZDeV95RlAtXzZSUkJPUWVnb2lIYXlDdkpvUkstblU5ckMzUkdkbjhKTVRMd01WZjU3UDJ6ckwza1VFcnhzSzRGZGFKWjIwX2htcWlZVGlYY2s0LVFDRGw1LTNB0gFyQVVfeXFMTU1ha2ktcWV0a28xUmkzdzBGc1BxMkRvU0ZxcWJ3bTdQREp6a04yTTFpS3ltRGcxSXhCTVhDY0hRUkU0bkN2R0RVZE9OeWlSMlNnYWRXTlozTzBQOFF3V0h4VHhMX05WaGtNeDl6M3FGQURR?oc=5",
         "source": "잡포스트",
-        "date": "2026-11-27"
+        "date": "2026-11-30"
       },
       {
-        "title": "네이버클라우드, 행정망서 이미지 생성 AI 활용한다…공공 특화 AI 서비스 고도화 - NAVERCorp.",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81VmhoTWJuY2s1SHZIYnEtaGpjbzhZOHFBYUFKcm1QZ1VZWkMzQy1ZR2p5RTBPeU12Z2drY0xRQkdrcF94UFNsZEVScUFUZFViaUJ2V05Nc0Fub2FReGp6SDg0RUdfQ1Vzck1NbEZFbUxWZw?oc=5",
+        "title": "네이버 공채 멈추고, 카카오 채용 36%↓…IT업계 덮친 개발자 고용 한파 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTjJLUEFOeGdvdW5pczdQV0QwdDk3R01jcE5ob3BJbGo2UXdselA5M1laTDlUNGpLV05Ya21xeU9yTjE1RFhXSDBaTWFGWWl4SHNTN2t3Y3g4Tm8?oc=5",
+        "source": "에너지경제신문",
+        "date": "2026-08-19"
+      },
+      {
+        "title": "[단독] \"AI로 검색 재편\"…네이버, `채용정보 검색`도 접는다 - 디지털데일리",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0b2JXOFB6a3k5VzlMQ0FtN25vN0RfbDIzNHFCTGlEWTNOVjFLYTN3dWVoU0pxSFdxQ2p0ZWhzVHVCRE5RMmRoZjNIUFhXT2dCWDlscHZ0VlpzYWZtOXF5X3d3?oc=5",
+        "source": "디지털데일리",
+        "date": "2026-10-26"
+      },
+      {
+        "title": "“AI 시대에도 블로그 창작자 수익 늘었다”… 네이버, AI 브리핑 도입 이후 창작자 지원 규모 약 2배 확대 - NAVERCorp.",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zMThyOU5nMnVUaFNrYUFTaDVBWm0yVUJCVVowQXhDa2RSWFl2Zm9ZaWpZSjdZaG1RTlpQZjZhSkRYV2ltdlFEdHpMV00tY0ZKRWx0TzdVQnpOeDJHRWZ0MzE2UlpTeFBLVDl6V25LZVdyUQ?oc=5",
         "source": "NAVERCorp.",
-        "date": "2026-11-26"
+        "date": "2026-08-07"
       },
       {
-        "title": "[11월 24일 고용24 채용정보] 네이버웹툰·한국원자력안전기술원·코오롱인더스트리·케이피한석화학·에스지씨이앤씨 - 뉴스투데이",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Qamp3aTZLaExkbi1oYThmZklZd19Da2xZWjN1TDdIVGtJMFFDNkgyRE5xazNIeGJ2Wk9FOVItTFRyTnA3Z1pnTWVEd0RHMXR0MFRMUXV6ejlyM2xYS0E?oc=5",
-        "source": "뉴스투데이",
-        "date": "2026-11-24"
+        "title": "네이버도, 카카오도 \"신입 개발자 공채 없어\"...IT업계 채용 공식 바뀐다 - 한국금융신문",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TT0hVMHh3YjVoZzZHOUREOXRFUTJneWlTbU9KcEhLU1BJYWhYUWVJZ0E0bWh1SEdfaHdJY2xyeS00Y1Q5cG5Vd0E2WGVxUEdZbGhxczVLLVBPVFdYUmxOZUlyNHU3SmwyVWRkcHRUNXZJTXlJUmU5SG8tN0I?oc=5",
+        "source": "한국금융신문",
+        "date": "2026-08-14"
+      },
+      {
+        "title": "네이버, 올해 신입공채 미정…AI 시대 '채용 공식' 다시 짠다 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2ZCNXV4SWgxR3hYYzJYcXpDXzJmX3Z3OE41REVRS3A2Y0RnMjhFVlE0UDcwc3VPU2c1NnV3b1ZuaDhOUlhERmZzQkJJU3F6SjNyUnVtQTFlM29CWk9jZm5ZVGdCd01aeDhzcmdMamRtQm5nbXdvVE5ydU1NX3YzdQ?oc=5",
+        "source": "이데일리",
+        "date": "2026-07-01"
       }
     ]
   }
