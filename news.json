@@ -1,44 +1,7 @@
 {
-  "updated": "2026-12-04 08:56",
+  "updated": "2026-12-04 22:12",
   "news": {
-    "삼성전자": [
-      {
-        "title": "삼성전자서비스, ‘현금 없는 서비스센터’ 확대 - 디지털비즈온",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1faFNxbFBJLUd0YzFsUEZEZE5GVTRQWXNZb0pBQnRmeGZjMnFRVXNaUjBkMHpiRkVTUG01dGYwcTVjUFV5MXdabDFteU5JV3U5QzNJUGFRaThiZGJzXzFnblZVMVlBNkFYUFZLQUF3UXjSAXRBVV95cUxQT2FoSGUzZWVzalFOeWEtOXRuX1ZqWkdLRE4wQWV0ai1YOHo3UTIyMUg4S05jWDVDYU5BYnlyZlY0MktSYmktTHJwOHJjdk1aZWw4ZDR4X0hmZVpiZlNULXhhUEdWcjh6LTVabUVvUGlvem9VZQ?oc=5",
-        "source": "디지털비즈온",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "삼성전자, 'CES 2027' 앞서 단독 행사 '더 퍼스트 룩' 개최 - 굿모닝경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vbUpEVUszT1UxTGNjVW1udmJMMk5lNWdDNUVMYWFwT1JwYkllLWgyaFhkSENpaGh3OS1Hakd4RlgzeEh3TGVDTmd1aWxrM1pIQ0pCWHJCUGVRNHVlVHBnQU55eTVrSy1wNUZOUw?oc=5",
-        "source": "굿모닝경제",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "삼성전자서비스, ‘현금 없는 서비스센터’ 확대 – 삼성전자 뉴스룸 - samsung.com",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYkJOYm5UUUxkdWFnaHYtR1AzQl9EUXlYNl9DQWFaMlo5ZFBEUE5fUHB1MnhWeXprSFNmeE9VNmVHMGZONnZPU1JVQlBtM2hVYnJjUXVodzRwdzVhY3RIZ092ZVdHRHRGWWJYOWdnNkdDZnFUSUs2U3BXd3p0WWFrYkNVZjQzMGs0R2VyZnFxY01xdkd6V3JSOHdhMFlvei02ZXhGbFdqM1A3VVZyQTl2SVoycXByaVFOUWJsVE1ZemZsc2J4MUpGMG1FNXRBODRrY0QwNWtjYVlueElGSVZfemRsdVhydDhhZzZWbGN0eGJDa2RYemh2V0tWT0RPSFZkVUxmMGJDQm5oQ3hLS3A3cFhCSElKdHMyV2VlUnFmWQ?oc=5",
-        "source": "samsung.com",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "삼성전자·넥슨 맞손…갤럭시로 게임 생태계 확장 - 스페셜경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NRFhad1ROOHIzSUZKa1JKTl9WaXV6d2RDd3BFQk1yOWd1VEhlengtUzV4WDM2ZkplUkJNOEVsTGJ4X0l5NUZkRTVMR0pVNEo2UkNTVC1aNTdGOW5FWTl1a1ZfLWlEeGdPSlhpSA?oc=5",
-        "source": "스페셜경제",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라” - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ODNLeXRkSkUzeDZaMWN3R1YwajVVbXdmVXRKeVhGY1c1UzktV0FLaUEzR2FjVDRRVXFPSFZlMXRmNWc1cjI5cnVpSzRURVg3UUQ5ZEdXRU0xZ9IBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
-        "source": "경향신문",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "삼성전자 \"DX부문 1만명 감축설 사실무근\"…노조는 진위 확인 나서 - 뉴스웍스",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11XzBfYjhhd2x1Wkg2VlNQSXdWZkNlZGUtZW1HdWZXMnJUQXJaWXdDTTVNcl9tQ0pQd2ZjaXNqWTlTdWtjMXN3Vi0wQU1VSGJCdktWTXhWX1h0MXFNbjlKQmhYYVNreWNrWDFLbHZVd9IBc0FVX3lxTE5hUFVYRERtRU01WVRsWEVsRUptSHlFOFk0ZWp2ek5uUjJta3ZqU0hYQkQtMWJUbERxN05DR0ZDU2lDSEFVdm45TmEyVkpXcndsdWs0YnpRMmNjRC1TOEswOFZLb0J6SVhhbVF1RHNBcEtCUWM?oc=5",
-        "source": "뉴스웍스",
-        "date": "2026-12-02"
-      }
-    ],
+    "삼성전자": [],
     "현대자동차": [
       {
         "title": "현대차그룹, ‘EV 충전 시작 속도 개선 기술’ 국내 충전기 제조사로 확대 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
@@ -59,22 +22,22 @@
         "date": "2026-12-03"
       },
       {
-        "title": "현대차, ‘더 뉴 싼타페’ 티저 이미지 최초 공개 - 오늘경제",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JY1Bmc215S1I2aDRIODZEMktlZG5pLTQ1UUx4bnRWX2FvMHYyS0FrTENhYlFIbzNSQjN4aFhPX3cyQTF5OGNNRk1OQ19DbTZ4Yk56YlN5MXFqLXBuX3Z0SmZKdVFTVGVWNGtkZ0lHWXVsZ00?oc=5",
-        "source": "오늘경제",
-        "date": "2026-12-03"
+        "title": "현대차 협력사 에스엘, 대표이사 명의도용 파문…‘권고사직’ 위조문서 확산 - 뉴스필드",
+        "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSzFrc2puV0dWOGRvd2NKcmNNUzlQQ1JvRXZTZThxNEhqREJPV1d5cm9ObW1UNTF0UF8yTktwWlpWb2ctdG1aS1JlWDFPVnlaQVdlUDNlNnUzQ3pKUVVWU0dxaVBDejFPUGN0YmFlZkp4emtxUWZuYjJCbE91UXRVWks4UFl0NWVBb0t2cTRuTkVhTG5UWFRCUWFidnJSTGhhTnR4LVp5ejlUbU5HamVKNlZWNklFY2pTU3pBOF9wa2ZmVW01b19VZE9sZ1lsWk5XTm1MeE0wdU4wR3BLdmtDRVBvRHJHVDcycUlZckFBb2loZ0dFUUp2bzRWQXJfLWdaT3dhbk9EVXVLc21UVTdiWjJtcFpLcy1rd21UcEZsMExXNEJ0SlE?oc=5",
+        "source": "뉴스필드",
+        "date": "2026-12-04"
       },
       {
-        "title": "현대차, 30년 만에 국내 완성차 공장 신설…울산서 전기차 생산 - 포인트데일리",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTWM1a1g2bnhYMkhOeTloU0FlNm9MZVhpT0R0Uk1oWjlEUEpCcXlTb3ZBTFc3S3ozUHgtaEtyLUtPRGZCUnlvV1otd0dEbTlLOV9mOWVtblVkMTU0VlRxR0ZpUVIzbVB4SkhIa1poRznSAXRBVV95cUxNd1FQQ0dyN3hpQ3d5MEZMa3Jlb1VjcmR2eE5tUWpBSmRTVkJWaW9MajRDM1BMY0UyTzdyYklmSmZ0OTl0UUdhQ1NvZ3U0b2ExOG5QWGtmZThKNlRoUjRsellnZjE3UG9sTU9YZXViQnRsN0RYcA?oc=5",
+        "title": "현대차, 연 20만대 울산 전기차 공장 준공... 폴스타코리아, 전국 전시장 8곳서 폴스타 3·4 시승 외[시경Today-자동차] - 시장경제신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwbVNJWGlNNnUzNWRNOXU1MWpCRDFpWnVzbVZxMi1fMl81eWhvVUpIQ05tV3FqQ1hrM05VdER1dUFwQVZCVjE1V1h1OEw3LTFodjI3WWlQYnc5SndhNHdCZWNqbWMzaVdTSEFLMzc0WnQ?oc=5",
+        "source": "시장경제신문",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "현대차그룹, 암참 ‘한·미 비즈니스 얼라이언스 어워드’ 수상 - 포인트데일리",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZEN4VUZoejRVbzh5R1pULXc0VGVTVmRiWDJKRTg5WXdSNVY3UThNeUt4QWpjTTc5bW9YY3ByVnUtTU5SSHRralZQd1hqSXY1cWNuR3dvelljTkY5ejN5ellHMllMRngwWS1QRWNZSWLSAXRBVV95cUxNRFFCbGVJVW5zeDRKOGVHalF4UlZVemVCby1BajhiV3I1SDJxQUlyZWNfRVlzVk9sNTBTd2M1c0JKSkwtMVFtN09scWNzSmhGMDJXOVc1ajRBZ3BudFZWNF9LWGp2NmZYT1FCbG1Sd25GYURQLQ?oc=5",
         "source": "포인트데일리",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "현대차, 2.6조 투입 울산 전기차 생산기지 준공 - 스페셜경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aRm5VZ0Qzdnh6SW1HVHNkWktSc3doeDUyRG5TLTl5UkNqU3Axa3dNMW9Ycl9Va2gtQ3lYQWotWFRMR3NfV3pqaHEwNzNyanV4M0xYelB2bERZeEtSRElzc2dHZjlYb0JDS0oybg?oc=5",
-        "source": "스페셜경제",
-        "date": "2026-12-03"
+        "date": "2026-12-02"
       }
     ],
     "SK하이닉스": [
@@ -85,10 +48,10 @@
         "date": "2026-12-03"
       },
       {
-        "title": "SK하이닉스, 조직개편 및 임원인사…AI 메모리 리더십 확대 - 굿모닝경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96ODduekZPZWtQR3lvR3dQUWNnZU5lT3lBd05NQzVzckRyOFlzVVJwakE1aFBvd2JmdTFYdVE4N0xqY3R1dFg0aWFPSll6eGctb1huZUlFVzYzcGI1UDZRVmE1NWdwSW82QWp6dA?oc=5",
-        "source": "굿모닝경제",
-        "date": "2026-12-03"
+        "title": "[2027전공돋보기] 한양대 반도체공학과 정시 정원외 나군 8명 모집.. 'SK하이닉스 채용조건형 계약학과’ 등록금 전액 지원 - 베리타스알파",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CNERBUTdMU0RsNlp2NnFEdnV0UDdNUHluTUFxNEVLcjVJMDRPQmF2VFdGRndWOXBXeEpZSGlGNnFka0hDMmR5cGhxSHRjaEsyWHQ2S0R5VmFlVW9RQmZlQ3Ewc0RKQ2hFNXlLNw?oc=5",
+        "source": "베리타스알파",
+        "date": "2026-12-04"
       },
       {
         "title": "자소서 없앤 하이닉스의 반전…“35분내 AI로 보고서 써내라” - 중앙일보",
@@ -97,10 +60,10 @@
         "date": "2026-12-01"
       },
       {
-        "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라” - 경향신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ODNLeXRkSkUzeDZaMWN3R1YwajVVbXdmVXRKeVhGY1c1UzktV0FLaUEzR2FjVDRRVXFPSFZlMXRmNWc1cjI5cnVpSzRURVg3UUQ5ZEdXRU0xZ9IBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
-        "source": "경향신문",
-        "date": "2026-11-28"
+        "title": "SK하이닉스, 조직개편 및 임원인사…AI 메모리 리더십 확대 - 굿모닝경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96ODduekZPZWtQR3lvR3dQUWNnZU5lT3lBd05NQzVzckRyOFlzVVJwakE1aFBvd2JmdTFYdVE4N0xqY3R1dFg0aWFPSll6eGctb1huZUlFVzYzcGI1UDZRVmE1NWdwSW82QWp6dA?oc=5",
+        "source": "굿모닝경제",
+        "date": "2026-12-03"
       },
       {
         "title": "SK하이닉스, 채용 성차별 의혹 불거져…재직자 \"오퍼레이터는 여자만, 메인트는 남자만\" - 뉴스필드",
@@ -109,9 +72,9 @@
         "date": "2026-11-30"
       },
       {
-        "title": "韓총리, 삼성전자·SK하이닉스에 “내년 채용 많이 해달라” - 동아일보",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lMamxwZ0JWb204dWh0VHp5ZWZWSUZYSXZRNk5xa0ZZa0xOZ3hQLV8zelN2aExLUG80QUNsbjZHZDV5elNVRllNeUpOZ0xscWxUNEpQYTJQVGJhWEphUE5zM2dtZk9iNUlTbDJBSmM4SUtmYk1ZVEUyZDBUZVV0bGlJR0ZvbjlMSUh4dC1mdHJFbnZyTUVPNWdKQV9aUGvSAWZBVV95cUxQZEFLQ3BXMXl0RTBTenZnUzBTT2R0cXZSQU9wX0xsOWNmZ1lpNEQ2MVFwdUx0RVdXeVZraW42NmQ2ZlRwTC1hQi1hb1pKREVRNndkYVVubXpWbGY3Z0ppNS1CeW5FYkE?oc=5",
-        "source": "동아일보",
+        "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라” - 경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ODNLeXRkSkUzeDZaMWN3R1YwajVVbXdmVXRKeVhGY1c1UzktV0FLaUEzR2FjVDRRVXFPSFZlMXRmNWc1cjI5cnVpSzRURVg3UUQ5ZEdXRU0xZ9IBX0FVX3lxTE1CcE1xTnVXclltNlJRY3dXZUVPSzlIajgyVERxWmkzTlNKeXhkOFRHcHFUUmJ4XzdnNWZnb0lXQnljWDlLV2NWUGxLN1lDV21ORWdfaDg3VEpRWDBycWtj?oc=5",
+        "source": "경향신문",
         "date": "2026-11-28"
       }
     ],
@@ -123,15 +86,15 @@
         "date": "2026-12-03"
       },
       {
-        "title": "LG전자, 전용선 없는 디스플레이로 B2B 시장 공략 - 스페셜경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NUJoUzRPT2hxOGVpZlA3Wm1aWEFtajlDbG1aWEhsRlNuNjItZjE2elh0eEp1V3hmRExCSUpVNGJKd1JPWW5IVWZzY0M4QzE2Z2ZpQURxVlIwek0xY2hMLWN6TEI0OUY1Mkg1cg?oc=5",
-        "source": "스페셜경제",
-        "date": "2026-12-03"
-      },
-      {
         "title": "LG전자, 별도 수신장비 없는 사이니지 공개 - IT조선",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TRHotVWdjX0piUFJIbGhLUTlQWmxyN1FIMDNpTXhLd1lyM3daMHhlb0JTTENDbjRQUWpIRU5oZ21GZ2ZTbXVhS3JzSDg1OHQxWWpzelNtb1pRMTlzc1pNaVZabzJubG5TUXNHYUxVb2PSAXRBVV95cUxNV2dPYXROQzJzSmRKNjh3OC1mNWtpZEdvTkNxdFZDWm9xLS1KYVRhOUc4cFIySll4RGEwTEZyZ3YwQndaNW9teF81VGo3ODlHSHZJdFFEcVhWdWFQMHQ2aTNUTzZOY0xEX3Y4ZlU1cUtjUW5vUg?oc=5",
         "source": "IT조선",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "LG전자, 전용선 없는 디스플레이로 B2B 시장 공략 - 스페셜경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52NUJoUzRPT2hxOGVpZlA3Wm1aWEFtajlDbG1aWEhsRlNuNjItZjE2elh0eEp1V3hmRExCSUpVNGJKd1JPWW5IVWZzY0M4QzE2Z2ZpQURxVlIwek0xY2hMLWN6TEI0OUY1Mkg1cg?oc=5",
+        "source": "스페셜경제",
         "date": "2026-12-03"
       },
       {
@@ -141,55 +104,18 @@
         "date": "2026-12-03"
       },
       {
-        "title": "LG전자, 고화질 영상전송 신기술 'IPMX' 적용 사이니지 공개 - 뉴스후플러스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ROXQ3VXpqZWVEcmZpQjlmdGJ3R05pU2FUX3FDY2RnVkF3b3FGLUtmMEVhOVN4X05RUTFzanU4Rl94YWtKb2x2eEVQVnNCUENLaGtfc1NiV2c0blN2VnRBaGRIM3IxWUhtTzRIS2Vn?oc=5",
-        "source": "뉴스후플러스",
-        "date": "2026-12-03"
-      },
-      {
         "title": "LG전자, 김장 김치 나누며 지역사회 이웃에 온정 전한다 - KIPOST",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmxaVUlUNFZ6QTY0UTNTdGNIZ0RJcExjYXVRRTlrM1NpZ3h4czJ3YzNhWTNtS0FXMUs1NjAwbThZRXZ0OTZFeTlJbHJNa1BEWk1SOTFrUEFQYWVLN3gxYXhNWkwtNWox0gFsQVVfeXFMTkdCMkJnVmI5YXkzeTJsRkxRakV3SnRJZVVjNVZZMlVXbVhMa2MxeDFFVndfUnRyZ0RETDlpUFd2Q3VxMmdWa0tQWHg2T1RIMlBqQVZPYTBDUGRaVmlILXdLdjFDMmFCbFE0Sk9x?oc=5",
         "source": "KIPOST",
         "date": "2026-11-26"
+      },
+      {
+        "title": "LG전자, 고화질 영상전송 신기술 'IPMX' 적용 사이니지 공개 - 뉴스후플러스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ROXQ3VXpqZWVEcmZpQjlmdGJ3R05pU2FUX3FDY2RnVkF3b3FGLUtmMEVhOVN4X05RUTFzanU4Rl94YWtKb2x2eEVQVnNCUENLaGtfc1NiV2c0blN2VnRBaGRIM3IxWUhtTzRIS2Vn?oc=5",
+        "source": "뉴스후플러스",
+        "date": "2026-12-03"
       }
     ],
-    "네이버": [
-      {
-        "title": "팀네이버, 광주은행과 지역 소상공인 금융지원·상권 활성화를 위한 업무협약 체결 l NAVER Corp. - NAVERCorp.",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlVHVWYTdVRk9DSGR4bEgxU0VSZlhTWTlwdzctMEpNaHhqdkkydXVaVVItdF9LVkFsT3JaVDU4Y1dzRU10clVnbWs1YVJiaUxjRTFlVU9EaGs1b1NTZE5lN0ZWa1pSMkNibEZSVEhKMFhoUQ?oc=5",
-        "source": "NAVERCorp.",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "“수생태계 복원”…네이버 후원으로 성남 탄천 보 철거 - 전기신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OdnpSd05wamJJaW1PV1E2bk5BWmlOVFdzcUl1SlZTcTBRQ0VXUlVRR0pWcWZXRXh5Sng4b2JLbko5UUwtRE9fYmFwYXhrVlhidlRTZGx6SzlrTFNNUlZkb3c3enQwc1IxU2NFQ9IBcEFVX3lxTFBFc3JIalhQVHB4MG5DV2xObzUxZ0stSmVzc2VWZk9BSnR0SjVxUFh3a19BQndObnRnNzdrTDhzX2RhRXlRcGZfa191a21CVGh5YXZxTi12d3dQUzFCdUNJTGdfZnp6eHdmdG1fWE9ESHk?oc=5",
-        "source": "전기신문",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "[대표님은 휴학 중] [직행] PC방서 시작한 채용플랫폼 창업…25살 이재헌의 'AI 헤드헌터' : 네이버 블로그 - Naver Blog",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXcwMmVraHlvMW5GZ2hpTnJRR2lBNkRad2ZMdVhOMzl3b2J6ZlpVZXNuNThiaS03QlJTNU5vclRNSXB5bVBkaVpqb1FjWmN0RWc0UUR0N0F3enlIZm1FSlJsb1dRY19MaVJzZDVGc1pIVGxDYmNuVGNhcHZ0YkcteHBYUGxnUHVxd0FFSXpTUQ?oc=5",
-        "source": "Naver Blog",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "면접 일정부터 신규 입사 안내까지…네이버웹툰 채용 운영 인력 모집 - 잡포스트",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xTzdnVWlBQ0EycVBFVVdScS1pNlQxWllmdlZCSU0zdTUzcEpYSk53Uldvb19jbFItRGw0UVptV2FWSllDSmNUWkVfbnpCbU13YXV2aDdrNTNpSkJTVndYNjBfS004MlhiN0gxUWhVRTNnZ9IBckFVX3lxTE0xTzdnVWlBQ0EycVBFVVdScS1pNlQxWllmdlZCSU0zdTUzcEpYSk53Uldvb19jbFItRGw0UVptV2FWSllDSmNUWkVfbnpCbU13YXV2aDdrNTNpSkJTVndYNjBfS004MlhiN0gxUWhVRTNnZw?oc=5",
-        "source": "잡포스트",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "네이버플러스멤버십 '네이버 멤버십'으로 이름 바꿨다 - 중소기업신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EM2o2NnRvdVF4SzB5RF9JaF94aks4OHlzdW5CUlNqU21pZEttWkNUZ0l5VXloMXVFNlgyR0VqUDZwVU03N1c1Rm9yNG9HNkR2YV9MdF9uQkJGeVlQUGxvRHUzSlRxZDZVdm9oTA?oc=5",
-        "source": "중소기업신문",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "경기도, “전세사기 12월부터 네이버부동산에서 확인” - 환경일보",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41SWZSUktWcm1JTWxmR1RhY3RfNWFrd2w0M0FiM3EwMG53MW93cWlob3pJLTRIWTJDak9ZXy1Oc3NvblcyUlFyN29DcUpiYnk0bHlBQTk5RUVlSEFIb0ZmaDBrTmV4bS1l?oc=5",
-        "source": "환경일보",
-        "date": "2026-11-30"
-      }
-    ]
+    "네이버": []
   }
 }
