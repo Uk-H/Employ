@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-18 13:06",
+  "updated": "2026-12-19 13:00",
   "news": {
     "삼성전자": [
-      {
-        "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용 - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BeTRmZkpzeDYtWlRhY1puS1lENmgwYU1sNENyTjAtVVMyamFVN1VnVkJ6N0h3aXpabDkzaTlQVzdTa1p6SVdBdkRmb19ZRFRmb3N5UHFveGtyR3ltd3o5ZHNQVVc1SXJIRmQ5Y0N3U23SAXRBVV95cUxPNjFEZTR0VW5PaktnblFOaVltNjJMdXNKVTNqMWhVOGgxQzF3SWh3RHN5Qms0SnY2ZUhOT19FREpRS2NTVkFWcG14UGxSS3REYVpwekdxRnBRQWtqdVRfOUVodnlacTVucjIyak1HLWJ4ZVl5TA?oc=5",
-        "source": "IT조선",
-        "date": "2026-12-18"
-      },
       {
         "title": "삼성전자 前 부사장이 전한 AI 시대…신입 채용부터 임원 평가까지[현장] - 아이뉴스24",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yU0hOall5X2k5VEFHaWk1d0UwZm16TzRkZzVBVnFJeTFJbmxVWk9hbFhiR3RJVjAzdVJZV0Q5LXpGXzlDMno2Uml0OA?oc=5",
@@ -15,9 +9,15 @@
         "date": "2026-12-17"
       },
       {
-        "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 게이밍 기술 적용 - 파이낸셜투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1Y0hZckxuMTBiQ3VXcnhobE93UnpiZi1TX2kydkNDOHo5b1dFRDZEOFhRaThWY0NwbzZsVVJaSzh3TW10NFBHSFU4VUJLbjRULUN2alJNZGcxSzlwOWcxbC1GTFdPYUdYdHfSAW5BVV95cUxONVlwd3FsRnNYTzFwdTQzU004MjAzUUt5bDNqLWRqN2JSeklCQ3owcHZ2R0FjV19iNzhtM1FsdnY3M284SlNPRUZaNkVKNVplM2dTRGhZVG40OVR3Q0tJOHE3Wjh1WHMxQjVER2E1UQ?oc=5",
-        "source": "파이낸셜투데이",
+        "title": "[더차트] 삼성전자, 가장 입사하고픈 기업 1위…5년만 쾌거 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SRzV2UUxpOEhSZXJ3Xy1CNGJvMnlnMHF2b05CZmQ4S2lZaEY1OWl0RWRMZWE1SmlVcGo2d1lyRGxBTWpGdGUtN0R1SkRJVGI2TVJLdEM2UVk1ejR4ZWhMT01WZy1GcnhGYUJr0gFwQVVfeXFMT2hiM3MybHliNzBpYnpiQjd4VThYVXVpQmxQSnFzdmhIbE1MazZGQjU2U1F3dW5jcXhac3JsWmRwR0I3YmZRS3pURlVndGJzNjhMQTRmaXk5SjBxN29VUkN0azFMc1FhSElMNjhrcnVhZQ?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 적용 - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BeTRmZkpzeDYtWlRhY1puS1lENmgwYU1sNENyTjAtVVMyamFVN1VnVkJ6N0h3aXpabDkzaTlQVzdTa1p6SVdBdkRmb19ZRFRmb3N5UHFveGtyR3ltd3o5ZHNQVVc1SXJIRmQ5Y0N3U23SAXRBVV95cUxPNjFEZTR0VW5PaktnblFOaVltNjJMdXNKVTNqMWhVOGgxQzF3SWh3RHN5Qms0SnY2ZUhOT19FREpRS2NTVkFWcG14UGxSS3REYVpwekdxRnBRQWtqdVRfOUVodnlacTVucjIyak1HLWJ4ZVl5TA?oc=5",
+        "source": "IT조선",
         "date": "2026-12-18"
       },
       {
@@ -27,19 +27,43 @@
         "date": "2026-11-28"
       },
       {
+        "title": "삼성전자 갤럭시 워치 ‘수면 무호흡 기능’, 병원 검사와 94% 일치 - 리버티코리아포스트",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YS1Z5RjhQX2hvMHp0ajJrVkp4b3U0cVB2Tk5zOF9tVm1OaEtsS3N5NGFNaVp0TThiOUFpckQ1WVY1aU1XVFlZaUlJaHR4eUpWZGZ6Sk5FN0pTdFdURThZYk5vWTnSAWdBVV95cUxOM2hDSTdaU3BtcC13LUNiQkpGVExmRXdvc3dyYmR4M1poUVNJT01VekRiYm5xSTJQV0xJS1RNcVBja0Fydk9RRldCdUx6MnJDdmJaaXY3X2ROTUZaTFE1b21JcFFUNHNR?oc=5",
+        "source": "리버티코리아포스트",
+        "date": "2026-12-18"
+      },
+      {
         "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자전환에 힘 모은다 - 굿모닝경제",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wX3pwak41RFd2Wmd2Z2VSQ1RzNFBSRUwxWjB3N2wxbWNlTms4amJOM2lKOVZrOThQek1fV3d1SEZQZDNQQzVQNDRjN3RGXzJUcUFwQ1hTMDNKSHMzT2hSQldVTWxzNXJJdUplRw?oc=5",
         "source": "굿모닝경제",
         "date": "2026-12-16"
-      },
-      {
-        "title": "삼성전자 갤럭시 워치 ‘수면 무호흡 기능’, 병원 표준검사와 94% 일치 - 뉴스와이어",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SU5MMWVlakFjTVREVWVYbnc1UUU1OHJWakVjOHJQb19OYTd5TkpkejBtYnVtckJJTkhNNmZHQnZKbGxjbHFtaUw5ZmE0WmY3WUctNXJ2dlhfajVvS0U4?oc=5",
-        "source": "뉴스와이어",
-        "date": "2026-12-18"
       }
     ],
     "현대자동차": [
+      {
+        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzdWdTQ0YXRnd2hrVUpXdXNIOUdpVU1jU0pHM1cxOFlUNWJhMDZBeFcyVkl3eHl6ZGItNDAwb3F0LWZiMC0tNFhWSFQ1c2hUQUFxLU9KekNwZjIxbUV3ZC0yVTJFUDMtYjZ1RGtENjI5bDREU1lTSDlTdVpyTUlyX3hmRDktRTNT?oc=5",
+        "source": "다나와 자동차",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "현대자동차, 더 뉴 싼타페 계약 개시 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFRZUUVmbXF2d2dzTWFIaUZ3Y3pZbWh4VG1QT2Y4eTRzT2xMSGJCN252YVVCWWc4MDY1Vk92bjc4THdBUE9KeFJzcUM3azNaNTRQREswV3pfYmVTSTJzRkJFMDRfZnVWeHpmeUZSQmYxNFVSQzU5STdydDJ2MVRmTUpjQTFQTVNxQ3FkUXFVSE8ycUo3YUNTZA?oc=5",
+        "source": "Hyundai Motor Group",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "현대자동차, 커스터머 GT 레이싱 진출 - 뉴스와이어",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5a25BTUkyMGh3Xzg2Ym5qRkZwQUh2b1VNMjB3YWdnZFY0bk9UOGc5cDZ6WnRtMWR3eXowSEdrQnRKTU51VDZ4Um5TU0M2YjhmRWxaQXdvZlFhMUEwbTlR?oc=5",
+        "source": "뉴스와이어",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "현대자동차, '더 뉴 싼타페' 최초 공개 - 오늘경제",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tX2dkM2VEaE1kSTlpalZqZzBMam1zeEt6ODVyVGFvM3hkbU0tOHZyZHJodDVuSDh5SVJ5MjNzc2J2ak16UTBVRk1BZHVDRE1TUzE2M3ptenJoR29iTEhhaExBTWh5MDQtUjNCaDdjVVZfYTA?oc=5",
+        "source": "오늘경제",
+        "date": "2026-12-16"
+      },
       {
         "title": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRZS0dmaXlSaWw3WmZkcHVITHVfRm9iQnZhUFZMSXlVcFJlMlNiVFoxQUpQM1R2eUZwek5HaW4wYUpUZ1d0cExqVEhIZ2NPem5oRVNzamU0MG12M25CYXZ0UjZQcWtSdzJ1enRPT1Joc0xfZkJVWUtVYkFGZDFaalMyZlpkQjlmT2lTUjZTdDloOGQ3MXBhdjFvalI5cGdpQnNqNzBHSHlUWV9aVVhNcVB5Yw?oc=5",
@@ -47,34 +71,10 @@
         "date": "2026-12-17"
       },
       {
-        "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - mauto.danawa.com",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbERDNHIzV19zaENyME1feUU3QlBnd0l4VndFSEptMUJfQUNUaVFpMUUwRFhUbzJtUERZWG9sYzdLLURIMDFteDJSSnd0NXlkNXZnOGdCMGhKUVVsWnp6Nkd1VE1KRjMxVDlBZTNJMlhIeUppWmk2OE9UdWF1QThyQTgzQkNUTFNwanV1bFp6cU0zZDM0SldveGxFV3d0UTNVUXItckhUMmNuNWhjSUw2azloUllWS0dHUm5na2MwX1NNcGlQalJMb2VISjkxaG9JZnhXVDlBcXFDZ2QzU2RRdVh1UEM1SWVD?oc=5",
-        "source": "mauto.danawa.com",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "고위 경영진 두텁게 짠 현대차, 기술·AX 실행력 승부수 - 굿모닝경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaU9iZkFQRFdOTlktWVBLSXlVWnUxcko0MndjNExiSHBxVmZqVTJ3aVJ5RGM2cHN3eHBZQUxNeDJldmljQ3BMWTVlelhfOUZTMnA2TW1UWDFoRGJPRHJuNXI1eXc3cFpTbEZoVQ?oc=5",
-        "source": "굿모닝경제",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "하나은행·현대차·기아, 해외 협력사 외화대출 지원…최대 4000억원 공급 - 파이낸셜투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95MnJuQ0NnWHlGNW9iaG1MRWlUejRkVmRSdTJLMjNISi1RWTE5eVkyOUJ4ZDdtTHFNOXNybUxXekpQMFRBemxWcGdIeEp6d19ycWZnM1NYNE0wU3pULVZjR2tqY2h3TDVkUHfSAW5BVV95cUxOdzdFNWxsd3lQTWxfdkpBYnYxT1FEZEk4dldPVndKVFp0WlBQTDJLckdIZlJiVDlJZzROekhpU0M2NEV3QXUzMkhFdVZHMDZHTnlIR2xXb1RBdDBMa0F3UzhJMGhlTk9STWd0cDd0QQ?oc=5",
-        "source": "파이낸셜투데이",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "현대차, '더 뉴 싼타페' 3856만원부터... 현대모비스, 램프사업 분할 예정대로 추진 외[시경Today-자동차] - 시장경제신문",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JM3FKUjg2QnVROUpGQmNaRHMwVVU5QzA2WjRzSVd5Zl9xZVJlS1RibFJJVHQ4LVp5bGNqelBQQTN2a1ctQ08xNEI1RGRQakxvYVN5bUZEUGpOREZBSkd3cXg4ejA2dldZY0pVQ3Biejk?oc=5",
-        "source": "시장경제신문",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "현대자동차 ‘더 뉴 싼타페’ 계약 개시 - 뉴스와이어",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TW9HaGNvaXlHSzdlUFRqbmtDemI2Y2N0SXZWbFBaeDREOUxKbzl5WURUc0tGLUVhS0pDTmlRajFRNHZtNnd1emhJUjBpczRVLXhEZ0VYTkRqYk4wdTNZ?oc=5",
-        "source": "뉴스와이어",
-        "date": "2026-12-18"
+        "title": "현대차그룹, 5년간 8.5조원 투입…협력사 미래차 전환 지원 - 전기신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqbXBwTmw1cy1kdWpndGE3bnJiSl9Jc0V5TFNfRHdtRUlqVUpybkxfOFdEak43RXNxT3RfMW92N1ZTaGxmWTFGN0JDN2R0cGgwVzFxQTVGQTJSM01KU3ZoVjhkbTl4SDVjX1d3SNIBcEFVX3lxTE9NMjhZZUxpQUZLMTBFcnNJY2pXSUpYdXMyZ1RVOFJ0X2ZkWHNNRFdJM2d5MG9Mc0h5WkVGUTRLbFpaZHFFaml6am5WTDkwRkt5TEEtTU91TEctLVJIajVWNGIwVFpmYkRQbEFZNU0wem8?oc=5",
+        "source": "전기신문",
+        "date": "2026-12-11"
       }
     ],
     "SK하이닉스": [
@@ -85,79 +85,79 @@
         "date": "2026-12-15"
       },
       {
+        "title": "SK하이닉스, 정부·안성시 등과 용인 반도체 클러스터 상생협력 ‘맞손’ - 리버티코리아포스트",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pLW9Nbnpac1l3Z1dKMzZWVW1tOG8wRXV4aUsyV3J4bWZ2YzBWbGdPLVI1MFhIRGJGYVV0NFFVM0ctODJxRTdOMzhJNmNnYlBZTzMyYVlzRDZDLXM5a0RIR3lNbjHSAWdBVV95cUxQTHZnMFlXUklybzhfTVBmSmFGOWZLZjdWVjhYZTgzc25WUTZ3ZV9RcWExLVhPUjJraElIbmV4RVVINll1UGd0SVVGd0FlYlRoRHZOdF80d2N3cEEzcUhPY2c1czVfWE93?oc=5",
+        "source": "리버티코리아포스트",
+        "date": "2026-12-18"
+      },
+      {
         "title": "SK하이닉스 협력사 채용 지원, 76% 정규직 전환…AI 매칭 도입 - 뉴스핌",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sSkd4NTFLTnNRSm5ZaThYSklUeHlWYV9KbEdoNFBWSG0tdnBoU2lyanF4ZXBNVE5fOUlqWXZUOFdCZ0JoNVR3SVFVSVlUUmhrMjlYQnpzNC1lRkYy?oc=5",
         "source": "뉴스핌",
         "date": "2026-12-15"
       },
       {
-        "title": "SK하이닉스, IEDM 2026서 차세대 HBM ‘STCO’ 플랫폼 공개 - 파이낸셜투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BYzRTUUwxWWdVOE4wWHNEVmdULVZVajV3YTlKeVVnbkUweVRjTUs3aUE2cTZRVHIyZTUwVnJOOFVTamVRVWQtUGZIZUtRN3V2NEtVLXR6dFBYM3RSV1ZCNENkV1QyNTUtSXfSAW5BVV95cUxNaDYxd3dhWWNNZVVGcEluQlRmdGVWbklNblRnbVFUQXQtalBGdGtXS0tzMTUwMnluLVJaVGd6am1ubmtzSVczX2QxOWx1Uk45RDVZaE9NRHNiYk1CeGxlQTlTQ0FuaVdDMVhCdXF3UQ?oc=5",
-        "source": "파이낸셜투데이",
-        "date": "2026-12-17"
+        "title": "SK하이닉스, 용인 클러스터 방류량 10% 줄인다 - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vVnFXOUI1cUxSZnRjT0tvMzRqb0RLZUx2SkN0R2JnMHZuNE9jRnUweGVpQ29vNGpqWF9SOHBYUkN1UDFyckNGdVRKYjl3VVZwcjllYjZUVVRWcTRwaGh2S2N4amRJMUswenBNRHFQbELSAXRBVV95cUxPUmtQVXpac1VGNkJRWGl0ZXVXZzhxMjhQUEphNVcyREFUeGR3UzNiSmpHclR2Skg4T0JQclpfckpBbmlkNWIteVQtVHZUVzJuWFhiQ3UzZWZOck5Sc0lITUNRbEJ6RjNqdUlXdXZDdzhreUhzcg?oc=5",
+        "source": "IT조선",
+        "date": "2026-12-18"
       },
       {
-        "title": "SK하이닉스, 협력사 ‘채용-교육-복지’ 전방위 지원…K-반도체 생태계 키운다 - 경인방송 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IekFmMUFmR0VOWXU5LXc1TlloSmhwbno2eFd6MmtFS3pWbW02dDdKRERJbXBmQ1FjSnROcmRsN1dwckNUNnllemdTbzhFUUhNMkNfTFdmVWE2R3BNVDNIRzNEWnjSAWhBVV95cUxNaXJRZjBQOG84RGJHSVlWYTdIbGh2SXZadEQwN0t3aHVJLXlfb0ZEd0hXSzNPdFhhM0stSlNYT2JuNDh1aDI2VC1NTnl0cnVVbEdUMHViWnFsc1RkVm9NQ3RjR3pYbnBFVw?oc=5",
-        "source": "경인방송 뉴스",
-        "date": "2026-12-15"
+        "title": "SK하이닉스, 용인클러스터 방류수 관리 강화 - 중소기업신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jYkl5UzlfcS1PM2JnLWlraEpvSjhoc2ZYUHNQSTBHSlBmYlVnUkt2U1QwWkFoWVU4R3llNUl1NUdGNXpnQmNLajFld0lHdC1qMTNVdjRmd1BPb1ZDX0xhWDhPNENCeXJ3aThwdw?oc=5",
+        "source": "중소기업신문",
+        "date": "2026-12-18"
       },
       {
-        "title": "SK하이닉스, 협력사 인재 육성 지원…교육 무상화·AI 채용 플랫폼 도입 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2owamZFYjRkeTNOMWsyMjdGLU9nTnFlcXJvZW1GYS1CQVFSSkhIQnI1TUJWcFI4amlmWGpEdjVmOV9GVkNiS2hhaHlwaEJQX1JpNTR0MG44N3ZVamNFUXNJV2EzV0gxY0VRMU1kRkpaTDhDNDZRYWx3b01oUHVLSkhjZWo?oc=5",
-        "source": "글로벌이코노믹",
-        "date": "2026-12-15"
-      },
-      {
-        "title": "SK하이닉스, 협력사 인재 동반성장 생태계 구축…AI 매칭 채용·현직자 무상 교육 - 위키리크스한국",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HV3Q4eGFZSTFkTGlJT1FzNnZfbllNUkU1U3VpUVo4RDdDVTdoMVoxRjlLOHZ5b3RnU3d1YUZVcTdiMFRQMFEzX09KOVAxbGZtOWNockNQam5Qa2ZlUFBSUTJSNlJFSHdRMm9zSjdDTlY?oc=5",
-        "source": "위키리크스한국",
-        "date": "2026-12-15"
+        "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 협약 - 뉴스후플러스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FVndkeDJhaDhJUWZBck45MERwUnUta2hyT3dhLWxFTHdBU2tNMUcxMGFEUWw0OTBNdjctQ3QwZHAzUkdub2c2UmNEMFY5Q2sxdFllbDQ1MGFBWENiTXc0RUdPYVhXcFFxM3B2NktR?oc=5",
+        "source": "뉴스후플러스",
+        "date": "2026-12-18"
       }
     ],
     "LG전자": [
       {
-        "title": "LG전자, 4색 광원 마이크로 RGB TV 공개 - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1scGVEZmtMQndTcUctXzBHT2JjOU1JaE9MX2lQUTBTV0NLNkpDZ2JDUzl2a2toM1dGVzgwV2pMLWFMa3dJMERBa0NSaUdfM19jbzc2Nlpsa1RHMTdWbjhZN25BU0JjOHRHUGFhYTAyVkrSAXRBVV95cUxPTlJUUGZsVnhBNDd6WkZqTC1sTUl1cVpqQ2YzdEtnOWpJblcyTDJRdnNMeGlhbGxxM1dnY2hBbldXU0l0S0FQU0NWZVRYckd0RFVOSFAxS1BBTnVrRGZTQ3h4MGtWMXp5SzE4aGYzTHVVdlpYcg?oc=5",
-        "source": "IT조선",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "LG전자 피지컬AI 기술 글로벌 안전인증 획득 - 중소기업신문",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSFdYSGZQSU91Vzl5SmJaanFHNEFReU1XOG9CTXVEZHFSSUc1ekF4Nm1ISkxUQ0tpREdYRDF0bzhvaFkzcTNNakpRcWR5aXF1ZUNIWUptNHVYaHQxVjRaM2RMYWtkaXBDSGc3cUtB?oc=5",
+        "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 설립 - 중소기업신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNFR2ZmVhTDcxR2hiNWhLUm9JQTJfaG5XLWp5eWJhN3Z1UEt1amRxd2NyZ0E2VnVEd2dUdnpiLVFyVWJKM2JpTHdOd0tKWDM2RUtyQkwzNnVWVTZLbWpGa2hCdXBtcHFlRF9jOQ?oc=5",
         "source": "중소기업신문",
-        "date": "2026-12-14"
+        "date": "2026-12-18"
       },
       {
-        "title": "LG전자 ‘LG 갤러리 플러스’, 로컬 아트 시리즈 ‘인도 컬렉션’ 선봬 - KIPOST",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GbDZDNzN6NWdXZzl6bjZBTU4wZkJtZjNIdmRCQ3c1cW1BUzY4Wlc5dUhyQ3lRWEtMMHpmemV0Q09nTkdRclNzTWE4MnlpUGxubVBsZ01ja3BsX3laOUk5MjV5THJsTjBt0gFsQVVfeXFMTWRiWEpXdWVobnR1QUF0NEVaXzAxT1E1dUFVRTViUGZyR3J2TTJLLUpLalptQWdfV3FQc2tBSy1kMFlQaFROd1FGSDl1YkRFclgzTkJvR3VSODdGZGxieUlrZlBsWmxpMkZVeC1R?oc=5",
+        "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축 - 파이낸셜투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TXNlZDY5MzF6ZC13ZkpUZ0RBUVNGeVRXWDNkd1FGSFc5NkV2YjNsd0ZOcC1ndlh3WEowQ05MbTVNbFUtYTlEdTcyb3N5LTJvZjR0dWt3RHNuelBTTnZMU0dBdm9CaXBqemfSAW5BVV95cUxPSlVKdnJSQVZkNm5PblRLczZ0cUF2VWJCeVdnWDlhelNLTnk1ZmMtSDhXTXhVZmxVM2ZKZmFsZDVvUmNhSkxPZzc1dFFYTzB6YXBWbG80QmFIazRaR29vLW1POUtFZ2ltZE1CZGxpUQ?oc=5",
+        "source": "파이낸셜투데이",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "LG 계약학과·1000억 패키지 부산대… 수시 충원율 99.9% 역대 최고 - 부산일보",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tTElyMm1XdWFJUEVkNDN0VnZuU1pVdXlfZlhpckRGeWdweldPNm0ycUhtX0R2RHZUVDBaaGEyNFFkUlM5TVBjbGJsejFGM2ZEMUpJWXlGdW1kX0huWFJtcVUzVG5hZFNGLVBLY0RaSDFVaE8wMHlyaA?oc=5",
+        "source": "부산일보",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "LG전자, 서울대와 로봇 인식·동작 학습 기술 연구 - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lWnFLNnR5QWhnbHg2SVhNbE1yZ1luSzhRMTdFeG8yckdaUGN1VkFCcllvSmxubktucXBCWkhhX2NzUENDVmxWeGhuallUWjdoVUxCN3RnQnh1WEtDT1oxRDMyMldqOGRQQlFmWTJsbU7SAXRBVV95cUxOQlJyVGdFcVVjX0VZWnVYaThlNGhwb0kxUjEzNm84cWdHMTVpR1hjZkM3OUl3RXZPZ0phaDJ5cy05eml0ZmxKN1U0UmhjV2JZa0dzXzBabVRKMldkR2NIRndLcjh4azA5Wm1fR0lXQmtjYmNhUg?oc=5",
+        "source": "IT조선",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "LG전자, 세계 최초 4色 광원과 컬러 필터 결합한 ‘LG 쿼드 컬러 마이크로 RGB AI’ TV 공개 - KIPOST",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idGdvTWU0WGZYSXVZREZXNW5scnUwNEJVMzJBQ18xdENlZ1hjY1dZcmc5a1JsS3hxYjRKV2pKYlRMZmNVSG5raDVFRHBwZnVJaVR6T0JWSnN4aUlzUXFtZmxHTlNvcUYy0gFsQVVfeXFMUGVYT1RXVXNBUENtcnRLTHpoZWhyakw2T2p5Q09wTE5ZSXNSS3hQVURLbTFrLXo4dGpnMklfRzc4cFZMZmhac09NbUNDVU15QWJ0eFl0X3JUamliVnotbndvMng1cGZOQVpEczds?oc=5",
         "source": "KIPOST",
-        "date": "2026-12-13"
+        "date": "2026-12-16"
       },
       {
         "title": "LG전자, 게임 공략법 알려주는 AI 게이밍 모니터 공개 - 뉴스후플러스",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNWpsMEx1eVFXbnpYVnZlZ2prZHNpQjBRM2xNaFhhZ2ZHTGJKdlJfZWg2dHpqams4eDlPNnBoUXlWNjR3cHFUWjVBaDkyUnAyR3B3akJTRUFnY2ViNUx3STZUSXo4eE1aeHRycWRn?oc=5",
         "source": "뉴스후플러스",
         "date": "2026-12-17"
-      },
-      {
-        "title": "LG전자, CES서 게이밍 모니터 공개...“AI가 게임 공략 돕는다” - 파이낸셜투데이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XS0RNVEJ6Tmh4MXBBVTJBV256UGF5WTM2T2lHQklNTnh2Tl9Bb21tVWxudi1WTHpzTk9vaGdFQWFTQkZaLU9zSzJ3Y0preG1vNHdEQ1gtc3VsR29OSURWdDNleXBlLVlIY3fSAW5BVV95cUxNWmVUUlJXejRob0hxcFBqX0I4aTZpSlh6WmNCYkg4eTVDdXd1OTA3cjlnVllZU1k2U1JyeURTbzJnM2RLd1lEVHM2NHdCeDdvUk1Yejl3QjVzUm9ELU5xOTFYX0d1MVZlaDRtZnJaZw?oc=5",
-        "source": "파이낸셜투데이",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "\"AI가 도움을\"…LG전자, 'CES 2027'서 프리미엄 게이밍 모니터 선봬 - 굿모닝경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cjdRbHVwUXFsT3hyV3ItaHl2N3VlbzNReWxTSF9BelAxLTc1X1JoQUhxTzhmWVpQZmJsRkhqdmZyYVlEbkRDWmR0WnZwTy1yTjRfaUYzRVZlU0MyNy01UEFJaUFVMDYwUWpmSw?oc=5",
-        "source": "굿모닝경제",
-        "date": "2026-12-17"
       }
     ],
     "네이버": [
       {
-        "title": "네이버, AI 일상 에이전트 '버드(Bird)' 출시 l NAVER Corp. - Navercorp",
+        "title": "네이버, AI 일상 에이전트 '버드(Bird)' 출시 l NAVER Corp. - NAVERCorp.",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xUTF5NnVaakd0OFVTMjJBZVZBUXRnZEljM3BCSUhjUVFCeHAxS3R6YlJZQW9XemxaU1l3cUMtY2JCRUpsUWRIVFQ1bDUweWRJR3ExT0swQUo3QTE4eWFDZzVzQkpMTFlkM3VkdQ?oc=5",
-        "source": "Navercorp",
+        "source": "NAVERCorp.",
         "date": "2026-12-16"
       },
       {
@@ -179,9 +179,9 @@
         "date": "2026-12-16"
       },
       {
-        "title": "팀네이버, AI 보안 기업 ‘티오리’와 보안 기술 등 중장기 협력키로 l NAVER Corp. - Navercorp",
+        "title": "팀네이버, AI 보안 기업 ‘티오리’와 보안 기술 등 중장기 협력키로 l NAVER Corp. - NAVERCorp.",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zUGhGRDUtb3p6aS16T3hwYlc4Q1h0NFFpSWlkZzVBYUNlX3RubXdHVGlMcTlKdGtnc2V6Nkllc3d0clJBSVIzMzBJWFRDc2JIR2hLVW5XbWJPdm9IbnpBTDh2Nkxkdm5yWllEUA?oc=5",
-        "source": "Navercorp",
+        "source": "NAVERCorp.",
         "date": "2026-12-15"
       },
       {
